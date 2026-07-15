@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+trades.csv
+daily_pnl.csv
+sentry.log
+TRADING_HALTED
+equity_insample.png
+equity_walkforward.png
+.claude/
